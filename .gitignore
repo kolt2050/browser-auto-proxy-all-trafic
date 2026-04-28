@@ -30,13 +30,7 @@ dist-ssr
 .env.production.local
 .env.local
 
-# Geosite database (downloaded at build time)
-public/geosite.dat
-geosite.dat
-
 # Build archives
-auto-proxy.zip
+*.zip
 
 .agent/
-
-node_modules/
